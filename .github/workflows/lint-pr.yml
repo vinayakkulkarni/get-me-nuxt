@@ -15,7 +15,7 @@ jobs:
       FORCE_COLOR: 1
     runs-on: ubuntu-latest
     steps:
-      - uses: live627/check-pr-signoff-action@v1
+      - uses: live627/check-pr-signoff-action@v1.0.0
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
 
