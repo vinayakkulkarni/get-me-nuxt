@@ -68,6 +68,14 @@ const typescript: NuxtConfig['typescript'] = {
   shim: false,
 };
 
+// Vite 8 minifies CSS with lightningcss, which rejects UnoCSS's doubled
+// `!important`; esbuild's CSS minifier accepts it.
+const vite: NuxtConfig['vite'] = {
+  build: {
+    cssMinify: 'esbuild',
+  },
+};
+
 export { modules } from './modules';
 export {
   app,
@@ -84,4 +92,5 @@ export {
   runtimeConfig,
   ssr,
   typescript,
+  vite,
 };
